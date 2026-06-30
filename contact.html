@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact aCXend — Start a Conversation</title>
+  <meta name="description" content="Get in touch with aCXend. Tell us about your operational goals and we'll come back with a tailored proposal within two business days." />
+  <meta name="theme-color" content="#0A1F4C" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact aCXend" />
+  <meta property="og:description" content="Start a conversation with our team." />
+  <meta property="og:image" content=" images/og-cover.jpg" />
+  <meta property="og:url" content=" contact.html" />
+  <link rel="canonical" href=" contact.html" />
+  <link rel="icon" href=" assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href=" index.html" class="brand">aC<span>X</span>end</a>
+      <nav aria-label="Primary">
+        <ul class="nav-menu">
+          <li><a href=".index.html">Home</a></li>
+          <li class="has-dropdown">
+            <button class="nav-trigger" aria-haspopup="true" aria-expanded="false">Services <span class="chev"></span></button>
+            <ul class="dropdown">
+              <li><a href=".services.html#customer-support">Customer Support</a></li>
+              <li><a href=" services.html#content-moderation">Content Moderation</a></li>
+              <li><a href=" services.html#web-development">Website Development</a></li>
+              <li><a href=" services.html#project-management">Project Management</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <button class="nav-trigger" aria-haspopup="true" aria-expanded="false">Engagement Models <span class="chev"></span></button>
+            <ul class="dropdown">
+              <li><a href=" engagement-models.html#staff-augmentation">Staff Augmentation</a></li>
+              <li><a href=" engagement-models.html#managed-services">Managed Services</a></li>
+              <li><a href=" engagement-models.html#hybrid">Hybrid Model</a></li>
+            </ul>
+          </li>
+          <li><a href=" about.html">About Us</a></li>
+          <li><a href=" contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a href=" contact.html" class="btn btn--primary">Start a Conversation</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero hero--compact">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">Contact</span>
+            <h1>Let’s start a conversation.</h1>
+            <p class="lede">Tell us about your goals. We’ll respond within two business days with a tailored point of view.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="form-grid">
+          <!--
+            =========================================================
+            WEB3FORMS INTEGRATION
+            ---------------------------------------------------------
+            1. Sign up free at https://web3forms.com
+            2. Replace REPLACE_WITH_YOUR_WEB3FORMS_ACCESS_KEY below
+               with your access key.
+            3. (Optional) update subject / from_name fields.
+            =========================================================
+          -->
+          <form id="contact-form" class="form reveal" novalidate>
+            <input type="hidden" name="access_key" value="REPLACE_WITH_YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" value="New inquiry from aCXend website" />
+            <input type="hidden" name="from_name" value="aCXend Website" />
+            <!-- Honeypot anti-spam -->
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+            <div class="form__row grid--2">
+              <div>
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" required autocomplete="name" />
+              </div>
+              <div>
+                <label for="company">Company Name</label>
+                <input id="company" name="company" type="text" autocomplete="organization" />
+              </div>
+            </div>
+            <div class="form__row">
+              <label for="email">Work Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+            <div class="form__row">
+              <label for="interest">I’m interested in</label>
+              <select id="interest" name="interest" required>
+                <option value="">Select an option</option>
+                <option>Customer Support</option>
+                <option>Content Moderation</option>
+                <option>Website Development</option>
+                <option>Project Management</option>
+                <option>Multiple / Not Sure</option>
+              </select>
+            </div>
+            <div class="form__row">
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" required placeholder="Share a bit about your goals, current setup, or timeline."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+          <aside class="contact-info reveal" data-delay="1">
+            <h3>Contact Information</h3>
+            <p>Prefer email or a quick call? We’re happy to start any way that works for you.</p>
+            <ul>
+              <li><strong>Email</strong><a href="mailto:hello@acxend.com">hello@acxend.com</a></li>
+              <li><strong>Business Hours</strong>Mon–Fri · 9am–6pm (your timezone)</li>
+              <li><strong>Response Time</strong>Within two business days, guaranteed.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section section--cloud">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Continue Exploring</span>
+          <h2>Not ready yet? Take a deeper look.</h2>
+        </div>
+        <div class="grid grid--2">
+          <a href=" services.html" class="card reveal">
+            <h3>What We Support</h3>
+            <p>Our four capabilities and the outcomes they’re built to drive.</p>
+            <span class="card__link">View services →</span>
+          </a>
+          <a href=" engagement-models.html" class="card reveal" data-delay="1">
+            <h3>How We Engage</h3>
+            <p>Three flexible engagement models — find the right fit for your team.</p>
+            <span class="card__link">View engagement models →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href=" index.html" class="brand">aC<span style="color:var(--color-light-accent)">X</span>end</a>
+          <p>Outsourced operations, built as a partnership.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href=" services.html#customer-support">Customer Support</a></li>
+            <li><a href=" services.html#content-moderation">Content Moderation</a></li>
+            <li><a href=" services.html#web-development">Website Development</a></li>
+            <li><a href=" services.html#project-management">Project Management</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Engagement</h4>
+          <ul>
+            <li><a href=" engagement-models.html#staff-augmentation">Staff Augmentation</a></li>
+            <li><a href=" engagement-models.html#managed-services">Managed Services</a></li>
+            <li><a href=" engagement-models.html#hybrid">Hybrid Model</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href=" about.html">About Us</a></li>
+            <li><a href=" contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> aCXend. All rights reserved.</span>
+        <span>Built for long-term partnerships.</span>
+      </div>
+    </div>
+  </footer>
+  <script src=" main.js" defer></script>
+</body>
+</html>
